@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+<body>
+    <h1>Exemplos de Formularios</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+        <p>
+            <label for="inum">Qual é seu ano de nascimento ?</label>
+            <input type="range" name="iinum" id="inum" required min="1900" max="2026" value="2000" oninput="data.innerHTML = Number(inum.value)">
+            <output id="data"></output>
+        </p>
+    </form>
+</body>
+</html>
