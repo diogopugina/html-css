@@ -79,7 +79,74 @@
             <input type="submit" value="Enviar">
             <input type="reset" value="Limpar">
         </p>
+        
     </form>
+    <h1>Exercicios de treinamentos</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+        <p>
+            <label for="n4">Numero:</label>
+            <input type="number" name="inum" id="n4">
+        </p>
+        <p>
+            <label for="n5">Numero </label>
+        </p>
+    </form>
+    <h1>testando meus conhecimentos</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+        <p>
+            <label for="n06">Numeros </label>
+            <input type="range" name="car" id="n06" required min="0" max="100" value="50" oninput="tela.innerHTML = Number(n06.value)">
+            <output id="tela">100</output>
+        </p>
+    </form>
+    <h1>Exemplo de idade</h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+        <p>
+            <label for="ano">Em que ano vc nasceu?</label>
+            <input type="number" name="anonasc" id="iano" required min="1900" max="2026" oninput="calcIdade()">
+        </p>
 
+        <p>
+            <label for="iidade">Sua idade é :</label>
+            <output id="iidade">0</output>
+        </p>
+
+        <p>
+            <input type="submit" value="enviar">
+            <input type="reset" value="limpar">
+        </p>
+        <script>
+            function calcIdade(params) {
+                let atual = new Date().getFullYear();
+                iidade.innerHTML = Number(atual) - Number(iano.value);               
+            }
+        </script>
+    </form>
+    <h1>Exemplo de formularios </h1>
+    <form action="cadastro.php" method="get" autocomplete="on">
+        <p>
+            <label for="oano">Ano que nasceu</label>
+            <input type="number" name="teste" id="oano" required min="1900" max="2026" oninput="calcular()">
+        </p>
+
+        <p>
+            <label for="eidade">Sua idadade é </label>
+            <output id="eidade">0</output>
+        </p>
+        
+        <p>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </p>
+
+        <p>
+            <script>
+                function calcular() {
+                    let novo = new Date().getFullYear();
+                    eidade.innerHTML = Number(novo) - Number(oano.value);
+                }
+            </script>
+        </p>
+    </form>        
 </body>
 </html>
